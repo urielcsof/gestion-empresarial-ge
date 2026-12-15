@@ -1,0 +1,13 @@
+interface:
+  display_name: GE Compras y Cadena de Suministro
+  short_description: Compras, inventarios, almacén y distribución
+  default_prompt: Usa $ge-cadena-suministro para resolver mi necesidad empresarial.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

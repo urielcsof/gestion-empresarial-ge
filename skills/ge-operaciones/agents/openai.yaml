@@ -1,0 +1,13 @@
+interface:
+  display_name: GE Operaciones y Procesos
+  short_description: Producción, capacidad y mejora operativa
+  default_prompt: Usa $ge-operaciones para resolver mi necesidad empresarial.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

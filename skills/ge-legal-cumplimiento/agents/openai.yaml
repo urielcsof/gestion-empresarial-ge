@@ -1,0 +1,13 @@
+interface:
+  display_name: GE Legal y Cumplimiento
+  short_description: Gobierno, contratos y riesgos regulatorios
+  default_prompt: Usa $ge-legal-cumplimiento para resolver mi necesidad empresarial.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gestion-empresarial-ge",
+  "version": "1.0.0",
+  "description": "Sistema modular de gestión empresarial: dirección, finanzas y 14 especialidades funcionales coordinadas por GE Maestra. Edición distribuible en español para empresas y consultoría.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Gestión Empresarial GE",
+        "shortDescription": "Gestión integral de empresas",
+        "longDescription": "GE Maestra coordina las especialidades de estrategia, TOTAL CONTA, RH, desarrollo organizacional, marketing, ventas, servicio al cliente, operaciones, compras y logística, calidad, legal, tecnología, proyectos, datos y riesgos. El complemento no incluye datos empresariales, conectores ni credenciales; utiliza documentos autorizados que cada empresa aporte. Requiere revisión profesional en casos legales, fiscales y de alto impacto."
+      }
+    }
+  }
+}

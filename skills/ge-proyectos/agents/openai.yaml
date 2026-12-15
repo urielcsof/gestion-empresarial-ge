@@ -1,0 +1,13 @@
+interface:
+  display_name: GE Gestión de Proyectos
+  short_description: Portafolio, recursos, cronograma y entrega
+  default_prompt: Usa $ge-proyectos para resolver mi necesidad empresarial.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

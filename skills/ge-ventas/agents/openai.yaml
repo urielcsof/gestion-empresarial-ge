@@ -1,0 +1,13 @@
+interface:
+  display_name: GE Ventas y Desarrollo Comercial
+  short_description: Proceso comercial, CRM y negociación
+  default_prompt: Usa $ge-ventas para resolver mi necesidad empresarial.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

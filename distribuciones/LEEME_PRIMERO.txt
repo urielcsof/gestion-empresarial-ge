@@ -1,0 +1,8 @@
+SISTEMA INTEGRAL DE GESTIÓN EMPRESARIAL GE — v1.0
+1. Lee Manual_GE_Instalacion_y_Operacion_v1.0.pdf.
+2. Para las 16 habilidades, importa GE_Complemento_Instalable_v1.0.zip en Complementos de ChatGPT cuando tu plan y administrador lo permitan.
+3. Para instalación selectiva abre skills_individuales y carga cada archivo ZIP desde Habilidades.
+4. Para Codex, extrae el ZIP instalable y copia las carpetas de skills/ a la ubicación descrita en el manual.
+5. Prueba GE Maestra y configura las fuentes propias de tu empresa con las plantillas.
+No subas este ZIP exterior como complemento. No incluye credenciales, datos privados ni conectores externos.
+TOTAL CONTA edición empresarial conserva la metodología y requiere documentación propia autorizada.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TOTAL CONTA"
+  short_description: "Contabilidad y finanzas con evidencia verificable"
+  default_prompt: "Usa $total-conta para analizar mis datos financieros y fuentes autorizadas."

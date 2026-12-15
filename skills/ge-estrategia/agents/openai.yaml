@@ -1,0 +1,13 @@
+interface:
+  display_name: GE Estrategia y Dirección
+  short_description: Planeación estratégica, dirección y modelos de negocio
+  default_prompt: Usa $ge-estrategia para resolver mi necesidad empresarial.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
